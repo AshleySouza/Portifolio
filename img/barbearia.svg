@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="barbeariaTitle" preserveAspectRatio="xMidYMid meet">
+  <title id="barbeariaTitle">Ilustração de barbearia</title>
+  <defs>
+    <linearGradient id="poleGradient" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#fff"/>
+      <stop offset="33%" stop-color="#e11d48"/>
+      <stop offset="66%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#fff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" rx="48" fill="#111827"/>
+  <rect x="520" y="120" width="160" height="560" rx="80" fill="url(#poleGradient)"/>
+  <rect x="540" y="130" width="120" height="520" rx="60" fill="#111827"/>
+  <path d="M600 145 c90 0 90 60 0 60 s-90 -60 0 -60" fill="#f8fafc" opacity="0.8"/>
+  <circle cx="600" cy="380" r="60" fill="#f8fafc" opacity="0.75"/>
+  <path d="M520 220 l160 0" stroke="#f8fafc" stroke-width="28" stroke-linecap="round"/>
+  <path d="M520 560 l160 0" stroke="#f8fafc" stroke-width="28" stroke-linecap="round"/>
+  <path d="M600 520 l130 150" stroke="#f8fafc" stroke-width="28" stroke-linecap="round"/>
+  <path d="M600 520 l-130 150" stroke="#f8fafc" stroke-width="28" stroke-linecap="round"/>
+  <path d="M690 560 c40 20 40 60 0 80" stroke="#f8fafc" stroke-width="30" fill="none" stroke-linecap="round"/>
+  <path d="M510 560 c-40 20 -40 60 0 80" stroke="#f8fafc" stroke-width="30" fill="none" stroke-linecap="round"/>
+</svg>

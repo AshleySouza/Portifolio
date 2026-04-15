@@ -1,0 +1,36 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Capa do projeto Loja de carros">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="22" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.13  0 0 0 0 0.83  0 0 0 0 0.93  0 0 0 0.55 0"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" rx="48" fill="url(#bg)"/>
+  <rect x="80" y="120" width="1040" height="520" rx="32" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.12)"/>
+  <rect x="140" y="200" width="520" height="220" rx="24" fill="rgba(255,255,255,0.08)" filter="url(#glow)"/>
+  <rect x="700" y="240" width="320" height="160" rx="22" fill="rgba(255,255,255,0.06)"/>
+  <circle cx="300" cy="510" r="60" fill="rgba(34,211,238,0.2)" filter="url(#glow)"/>
+  <circle cx="460" cy="510" r="60" fill="rgba(245,158,11,0.2)" filter="url(#glow)"/>
+  <rect x="140" y="600" width="920" height="14" rx="7" fill="url(#accent)" filter="url(#glow)"/>
+  <g stroke="#e6eef8" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.85">
+    <path d="M750 360h170"/>
+    <path d="M770 410h130"/>
+    <path d="M730 410l40-40h120l40 40"/>
+    <circle cx="780" cy="450" r="26"/>
+    <circle cx="900" cy="450" r="26"/>
+  </g>
+  <text x="140" y="180" fill="#e6eef8" font-family="'Space Grotesk', Arial, sans-serif" font-size="46" font-weight="700">Loja de carros</text>
+  <text x="140" y="240" fill="#9fb1c6" font-family="'Manrope', Arial, sans-serif" font-size="24">Experiência digital focada em performance e usabilidade.</text>
+</svg>
