@@ -1,0 +1,24 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1200" height="800" rx="40" fill="#0F1B2E"/>
+<rect x="92" y="104" width="1016" height="592" rx="32" fill="#12233B" stroke="#2DD4BF" stroke-width="4"/>
+<rect x="154" y="168" width="314" height="196" rx="24" fill="#0B1221" stroke="#22D3EE" stroke-width="4"/>
+<rect x="518" y="168" width="522" height="88" rx="20" fill="#0B1221" stroke="#F59E0B" stroke-width="4"/>
+<rect x="518" y="276" width="522" height="88" rx="20" fill="#0B1221" stroke="#22D3EE" stroke-width="4"/>
+<rect x="154" y="406" width="886" height="76" rx="18" fill="#0B1221" stroke="#334155" stroke-width="4"/>
+<rect x="154" y="510" width="420" height="118" rx="24" fill="#0B1221" stroke="#F59E0B" stroke-width="4"/>
+<rect x="620" y="510" width="420" height="118" rx="24" fill="#0B1221" stroke="#22D3EE" stroke-width="4"/>
+<path d="M250 242H372" stroke="#22D3EE" stroke-width="18" stroke-linecap="round"/>
+<path d="M250 286H372" stroke="#334155" stroke-width="18" stroke-linecap="round"/>
+<path d="M582 212H690" stroke="#F59E0B" stroke-width="18" stroke-linecap="round"/>
+<path d="M734 212H970" stroke="#334155" stroke-width="18" stroke-linecap="round"/>
+<path d="M582 320H706" stroke="#22D3EE" stroke-width="18" stroke-linecap="round"/>
+<path d="M752 320H970" stroke="#334155" stroke-width="18" stroke-linecap="round"/>
+<path d="M214 444H970" stroke="#334155" stroke-width="18" stroke-linecap="round"/>
+<circle cx="226" cy="569" r="22" fill="#F59E0B"/>
+<path d="M276 549H500" stroke="#334155" stroke-width="18" stroke-linecap="round"/>
+<path d="M276 592H450" stroke="#22D3EE" stroke-width="18" stroke-linecap="round"/>
+<circle cx="692" cy="569" r="22" fill="#22D3EE"/>
+<path d="M742 549H966" stroke="#334155" stroke-width="18" stroke-linecap="round"/>
+<path d="M742 592H910" stroke="#F59E0B" stroke-width="18" stroke-linecap="round"/>
+<text x="154" y="96" fill="#E6EEF8" font-family="Arial, sans-serif" font-size="42" font-weight="700">Controle de Estoque</text>
+</svg>

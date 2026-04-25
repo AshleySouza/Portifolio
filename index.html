@@ -28,7 +28,8 @@
                 <li><a href="#inicio" class="menu-link">Início</a></li>
                 <li><a href="#sobre" class="menu-link">Sobre</a></li>
                 <li><a href="#destaques" class="menu-link">Destaques</a></li>
-                <li><a href="#emdesenvolvimento" class="menu-link">Em Desenvolvimento</a></li>
+                <li><a href="#emdesenvolvimento" class="menu-link">Projetos em Andamento</a></li>
+                <li><a href="#aprendizado" class="menu-link">Em Aprendizado</a></li>
                 <li><a href="#conhecimentos" class="menu-link">Conhecimentos</a></li>
                 <li><a href="#linha-do-tempo" class="menu-link">Linha do Tempo</a></li>
                 <li><a href="#projetos" class="menu-link">Projetos</a></li>
@@ -88,36 +89,76 @@
         </section>
 
         <section id="emdesenvolvimento" class="emdesenvolvimento">
-            <h2 class="titulo-secao">Em Desenvolvimento</h2>
-            <p class="emdesenvolvimento-texto">Projetos em andamento: Sistema de Agenda Médica, Sistema de Controle de Estoque, Sistema de Pagamento e Gerenciador de Clientes.</p>
+            <h2 class="titulo-secao">Projetos em Andamento</h2>
+            <p class="emdesenvolvimento-texto">Os projetos abaixo estao em desenvolvimento ativo e recebem destaque especial no portfólio para diferenciar do restante.</p>
+            <div class="projetos-caixa projetos-andamento-caixa">
+                <article class="projeto-card projeto-em-andamento" data-tags="backend api java">
+                    <div class="status-faixa">Em desenvolvimento</div>
+                    <img src="img/agenda-medica.svg" alt="Sistema de Agenda Medica" class="projetos-imagem" width="1200" height="800" loading="lazy" decoding="async">
+                    <div class="caixa-textos-projetos">
+                        <span class="badge-status">Projeto em andamento</span>
+                        <h3 class="info-projetos">Sistema de Agenda Medica</h3>
+                        <p class="paragrafo-projetos">Sistema desenvolvido em Java com Spring para gerenciar consultas, medicos, pacientes e validacao automatica de horarios.</p>
+                        <div class="tags">
+                            <span>Java</span>
+                            <span>Spring</span>
+                            <span>Backend</span>
+                            <span>API</span>
+                        </div>
+                        <div class="projeto-acoes">
+                            <a href="#projetos" class="botao botao-primario">Ver destaque nos projetos</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="projeto-card projeto-em-andamento" data-tags="backend api python sql">
+                    <div class="status-faixa">Em desenvolvimento</div>
+                    <img src="img/controle-estoque.svg" alt="Sistema de Controle de Estoque" class="projetos-imagem" width="1200" height="800" loading="lazy" decoding="async">
+                    <div class="caixa-textos-projetos">
+                        <span class="badge-status">Projeto em andamento</span>
+                        <h3 class="info-projetos">Sistema de Controle de Estoque</h3>
+                        <p class="paragrafo-projetos">Aplicacao em Python com Flask para controlar estoque, pagamentos e clientes em um mesmo fluxo de operacao.</p>
+                        <div class="tags">
+                            <span>Python</span>
+                            <span>Flask</span>
+                            <span>Pagamentos</span>
+                            <span>Clientes</span>
+                        </div>
+                        <div class="projeto-acoes">
+                            <a href="#projetos" class="botao botao-primario">Ver destaque nos projetos</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="evolucao" class="aprendizado">
+            <h2 class="titulo-secao">Em aprendizado</h2>
+            <p class="emdesenvolvimento-texto">Tecnologias e metodologias que seguem em evolucao continua no meu processo de aprendizado e pratica.</p>
             <div class="lista-cards">
                 <div class="card-pequeno">
                     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" alt="APIs" class="icone-card">
-                    <span>APIs</span>
+                    <span>APIs REST</span>
                 </div>
                 <div class="card-pequeno">
                     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" class="icone-card">
-                    <span>Framework React</span>
+                    <span>React</span>
+                </div>
+                <div class="card-pequeno">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring" class="icone-card">
+                    <span>Spring</span>
+                </div>
+                <div class="card-pequeno">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" alt="Flask" class="icone-card">
+                    <span>Flask</span>
                 </div>
                 <div class="card-pequeno">
                     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-plain.svg" alt="Scrum" class="icone-card">
                     <span>Scrum</span>
                 </div>
                 <div class="card-pequeno">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Sistema de Agenda Médica" class="icone-card">
-                    <span>Sistema de Agenda Médica</span>
-                </div>
-                <div class="card-pequeno">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="Sistema de Controle de Estoque" class="icone-card">
-                    <span>Sistema de Controle de Estoque</span>
-                </div>
-                <div class="card-pequeno">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/paypal/paypal-original.svg" alt="Sistema de Pagamento" class="icone-card">
-                    <span>Sistema de Pagamento</span>
-                </div>
-                <div class="card-pequeno">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="Gerenciador de Clientes" class="icone-card">
-                    <span>Gerenciador de Clientes</span>
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" class="icone-card">
+                    <span>Versionamento com Git</span>
                 </div>
             </div>
         </section>
@@ -242,9 +283,9 @@
                     <img src="img/biblioteca-virtual.svg" alt="Biblioteca virtual" class="projetos-imagem" width="1200" height="800" loading="lazy" decoding="async">
                     <div class="caixa-textos-projetos">
                         <h3 class="info-projetos">Biblioteca virtual</h3>
-                        <p class="paragrafo-projetos">Aplicação para facilitar o acesso e o gerenciamento de livros digitais, simulando o funcionamento de uma biblioteca moderna.</p>
+                        <p class="paragrafo-projetos">Aplicacao desenvolvida em Python para facilitar o acesso e o gerenciamento de livros digitais, simulando o funcionamento de uma biblioteca moderna.</p>
                         <div class="tags">
-                            <span>Node</span>
+                            <span>Python</span>
                             <span>SQL</span>
                             <span>UX</span>
                             <span>Web</span>
@@ -255,11 +296,13 @@
                     </div>
                 </article>
 
-                <article class="projeto-card" data-tags="backend api java">
+                <article class="projeto-card projeto-em-andamento" data-tags="backend api java">
+                    <div class="status-faixa">Em desenvolvimento</div>
                     <img src="img/agenda-medica.svg" alt="Sistema de Agenda de Consultas Médicas" class="projetos-imagem" width="1200" height="800" loading="lazy" decoding="async">
                     <div class="caixa-textos-projetos">
-                        <h3 class="info-projetos">Sistema de Agenda de Consultas Médicas (Em Andamento)</h3>
-                        <p class="paragrafo-projetos">Backend em desenvolvimento para gerenciar agendamentos médicos com cadastro de pacientes, médicos e validação automática de horários.</p>
+                        <span class="badge-status">Projeto em andamento</span>
+                        <h3 class="info-projetos">Sistema de Agenda de Consultas Medicas</h3>
+                        <p class="paragrafo-projetos">Backend em Java com Spring para gerenciar agendamentos medicos, cadastro de pacientes, profissionais e validacao automatica de horarios.</p>
                         <div class="tags">
                             <span>Java</span>
                             <span>Spring</span>
@@ -267,7 +310,26 @@
                             <span>Em andamento</span>
                         </div>
                         <div class="projeto-acoes">
-                            <a href="https://demo-consultas-medicas.com" target="_blank" class="botao botao-primario" aria-label="Acessar demonstração online do projeto Consultas Médicas">Demo Online</a>
+                            <a href="#emdesenvolvimento" class="botao botao-primario" aria-label="Ver o destaque do projeto Sistema de Agenda de Consultas Medicas">Ver destaque</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="projeto-card projeto-em-andamento" data-tags="backend api python sql">
+                    <div class="status-faixa">Em desenvolvimento</div>
+                    <img src="img/controle-estoque.svg" alt="Sistema de Controle de Estoque" class="projetos-imagem" width="1200" height="800" loading="lazy" decoding="async">
+                    <div class="caixa-textos-projetos">
+                        <span class="badge-status">Projeto em andamento</span>
+                        <h3 class="info-projetos">Sistema de Controle de Estoque</h3>
+                        <p class="paragrafo-projetos">Sistema em Python com Flask que abrange controle de estoque, fluxo de pagamento e gerenciamento de clientes.</p>
+                        <div class="tags">
+                            <span>Python</span>
+                            <span>Flask</span>
+                            <span>Estoque</span>
+                            <span>Pagamentos</span>
+                        </div>
+                        <div class="projeto-acoes">
+                            <a href="#emdesenvolvimento" class="botao botao-primario" aria-label="Ver o destaque do projeto Sistema de Controle de Estoque">Ver destaque</a>
                         </div>
                     </div>
                 </article>

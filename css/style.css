@@ -305,6 +305,21 @@ h3 {
     margin: 0 auto;
 }
 
+.emdesenvolvimento,
+.evolucao,
+.conhecimentos {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.emdesenvolvimento-texto {
+    text-align: center;
+    color: var(--muted);
+    max-width: 780px;
+    margin: -1.1rem auto 2rem;
+    line-height: 1.7;
+}
+
 .card-pequeno {
     background: var(--card);
     border: 1px solid var(--stroke);
@@ -372,6 +387,10 @@ h3 {
     margin: 0 auto;
 }
 
+.projetos-andamento-caixa {
+    margin-top: 2.5rem;
+}
+
 .projeto-card {
     background: var(--card);
     border: 1px solid var(--stroke);
@@ -386,6 +405,35 @@ h3 {
 .projeto-card:hover {
     transform: translateY(-8px);
     border-color: rgba(245, 158, 11, 0.4);
+}
+
+.projeto-em-andamento {
+    position: relative;
+    border: 1px solid rgba(34, 211, 238, 0.55);
+    background:
+        linear-gradient(180deg, rgba(34, 211, 238, 0.08), rgba(255, 255, 255, 0.03)),
+        var(--card);
+}
+
+.projeto-em-andamento:hover {
+    border-color: rgba(34, 211, 238, 0.9);
+    box-shadow: 0 24px 60px rgba(34, 211, 238, 0.18);
+}
+
+.status-faixa {
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    z-index: 1;
+    background: linear-gradient(135deg, var(--brand), var(--brand-2));
+    color: var(--bg-1);
+    font-size: 0.76rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 0.45rem 0.85rem;
+    border-radius: 999px;
+    box-shadow: var(--shadow);
 }
 
 .destaque-apk {
@@ -431,6 +479,19 @@ h3 {
     font-size: 0.75rem;
     color: var(--muted);
     letter-spacing: 0.03em;
+}
+
+.badge-status {
+    width: fit-content;
+    padding: 0.35rem 0.8rem;
+    border-radius: 999px;
+    border: 1px solid rgba(34, 211, 238, 0.4);
+    color: var(--brand);
+    background: rgba(34, 211, 238, 0.08);
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
 }
 
 .projeto-acoes {
