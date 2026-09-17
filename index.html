@@ -5,8 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfólio | Ashley Vitória</title>
-    <meta name="description" content="Portfólio de Ashley Vitória, desenvolvedora full stack com experiência em Java, Python, SQL, QA e projetos modernos.">
-    <meta name="keywords" content="portfólio, desenvolvimento, projetos, full stack, Java, Python, SQL, QA, Ashley Vitória">
+    <meta name="description" content="Portfólio de Ashley Vitória, desenvolvedora backend com foco em Java, Spring, APIs REST, SQL e qualidade de software.">
+    <meta name="keywords" content="portfólio, desenvolvimento backend, Java, Spring, APIs REST, SQL, QA, Ashley Vitória">
     <meta name="author" content="Ashley Vitória">
     <link rel="preload" as="image" href="img/image.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,11 +27,9 @@
             <ul class="menu" id="menu-principal">
                 <li><a href="#inicio" class="menu-link">Início</a></li>
                 <li><a href="#sobre" class="menu-link">Sobre</a></li>
-                <li><a href="#destaques" class="menu-link">Destaques</a></li>
                 <li><a href="#emdesenvolvimento" class="menu-link">Projetos em Andamento</a></li>
-                <li><a href="#aprendizado" class="menu-link">Em Aprendizado</a></li>
-                <li><a href="#conhecimentos" class="menu-link">Conhecimentos</a></li>
-                <li><a href="#linha-do-tempo" class="menu-link">Linha do Tempo</a></li>
+                <li><a href="#conhecimentos" class="menu-link">Stack</a></li>
+                <li><a href="#linha-do-tempo" class="menu-link">Trajetória</a></li>
                 <li><a href="#projetos" class="menu-link">Projetos</a></li>
                 <li><a href="#contato" class="menu-link">Contato</a></li>
             </ul>
@@ -44,16 +42,17 @@
             <div class="hero-texto">
                 <span class="eyebrow">Olá, eu sou</span>
                 <h1>Ashley Vitória</h1>
-                <p class="hero-sub">Desenvolvedora Full Stack focada em criar experiências completas, com backends sólidos, interfaces cuidadosas e qualidade garantida por QA.</p>
+                <p class="hero-cargo">Desenvolvedora Backend • Java & Spring</p>
+                <p class="hero-sub">Construo APIs e sistemas com regras de negócio claras, dados bem estruturados e qualidade acompanhada por testes.</p>
                 <div class="hero-cta">
                     <a href="#projetos" class="botao botao-primario">Ver projetos</a>
                     <a href="#contato" class="botao botao-secundario">Falar comigo</a>
                 </div>
                 <div class="hero-meta">
-                    <span>Java</span>
-                    <span>Python</span>
+                    <span>Java + Spring</span>
+                    <span>APIs REST</span>
                     <span>SQL</span>
-                    <span>QA</span>
+                    <span>Testes</span>
                 </div>
             </div>
             <div class="hero-media">
@@ -65,7 +64,10 @@
             <h2 class="titulo-secao">Sobre Mim</h2>
             <div class="sobre-caixa">
                 <p class="sobre-paragrafo">
-                    Olá! Sou Ashley, desenvolvedora full stack com experiência em Java, Python, SQL e testes de qualidade (QA). Apaixonada por tecnologia, gosto de criar soluções completas, do backend ao frontend, sempre buscando eficiência, performance e boa experiência do usuário. Tenho vivência com automação de testes e integração de sistemas e estou em busca de novos desafios para continuar evoluindo na área de desenvolvimento de software.
+                    Sou desenvolvedora backend em formação, com foco no ecossistema Java e Spring. Gosto de transformar necessidades reais em regras de negócio, APIs e fluxos confiáveis. Nos meus projetos, pratico modelagem de dados, validações e testes para construir soluções que sejam fáceis de entender, manter e evoluir.
+                </p>
+                <p class="sobre-paragrafo">
+                    Minha experiência com Python, interfaces web e QA complementa esse foco: ela me ajuda a compreender o produto de ponta a ponta sem perder a profundidade que estou construindo em backend Java.
                 </p>
             </div>
         </section>
@@ -74,36 +76,44 @@
             <h2 class="titulo-secao">Destaques</h2>
             <div class="destaques-caixa">
                 <div class="destaque-card">
-                    <span class="destaque-numero">5</span>
-                    <p class="destaque-texto">Projetos publicados e demonstráveis.</p>
+                    <span class="destaque-numero">Java + Spring</span>
+                    <p class="destaque-texto">Minha especialidade principal e o ecossistema em que estou aprofundando meus estudos.</p>
                 </div>
                 <div class="destaque-card">
-                    <span class="destaque-numero">Full Stack</span>
-                    <p class="destaque-texto">Backends sólidos com interfaces cuidadosas.</p>
+                    <span class="destaque-numero">APIs + SQL</span>
+                    <p class="destaque-texto">Regras de negócio, integrações e dados organizados para sustentar cada aplicação.</p>
                 </div>
                 <div class="destaque-card">
                     <span class="destaque-numero">QA</span>
-                    <p class="destaque-texto">Qualidade garantida com testes e validações.</p>
+                    <p class="destaque-texto">Testes e validações fazem parte do desenvolvimento, não apenas da etapa final.</p>
                 </div>
             </div>
         </section>
 
         <section id="emdesenvolvimento" class="emdesenvolvimento">
             <h2 class="titulo-secao">Projetos em Andamento</h2>
-            <p class="emdesenvolvimento-texto">Os projetos abaixo estao em desenvolvimento ativo e recebem destaque especial no portfólio para diferenciar do restante.</p>
+            <p class="emdesenvolvimento-texto">Projetos que uso para aprofundar o ecossistema backend, documentando decisões e evolução durante o desenvolvimento.</p>
             <div class="projetos-caixa projetos-andamento-caixa">
                 <article class="projeto-card projeto-em-andamento" data-tags="backend api java">
                     <div class="status-faixa">Em desenvolvimento</div>
-                    <img src="img/agenda-medica.svg" alt="Sistema de Agenda Medica" class="projetos-imagem" width="1200" height="800" loading="lazy" decoding="async">
+                    <img src="img/agenda-medica.svg" alt="Sistema de Agenda Médica" class="projetos-imagem" width="1200" height="800" loading="lazy" decoding="async">
                     <div class="caixa-textos-projetos">
                         <span class="badge-status">Projeto em andamento</span>
-                        <h3 class="info-projetos">Sistema de Agenda Medica</h3>
-                        <p class="paragrafo-projetos">Sistema desenvolvido em Java com Spring para gerenciar consultas, medicos, pacientes e validacao automatica de horarios.</p>
+                        <h3 class="info-projetos">Sistema de Agenda Médica</h3>
+                        <p class="paragrafo-projetos">API em Java e Spring para organizar consultas, pacientes e profissionais sem conflitos de horário.</p>
+                        <details class="projeto-sobre">
+                            <summary>Sobre o projeto</summary>
+                            <div class="projeto-sobre-conteudo">
+                                <p><strong>Problema:</strong> centralizar agendamentos e impedir que o mesmo horário seja reservado mais de uma vez.</p>
+                                <p><strong>Minha atuação:</strong> definição das entidades, regras de disponibilidade, validações e endpoints da API.</p>
+                                <p><strong>Em aprofundamento:</strong> arquitetura em camadas, tratamento de erros e testes das regras de negócio com Spring.</p>
+                            </div>
+                        </details>
                         <div class="tags">
                             <span>Java</span>
                             <span>Spring</span>
-                            <span>Backend</span>
-                            <span>API</span>
+                            <span>API REST</span>
+                            <span>SQL</span>
                         </div>
                         <div class="projeto-acoes">
                             <a href="#projetos" class="botao botao-primario">Ver destaque nos projetos</a>
@@ -117,7 +127,15 @@
                     <div class="caixa-textos-projetos">
                         <span class="badge-status">Projeto em andamento</span>
                         <h3 class="info-projetos">Sistema de Controle de Estoque</h3>
-                        <p class="paragrafo-projetos">Aplicacao em Python com Flask para controlar estoque, pagamentos e clientes em um mesmo fluxo de operacao.</p>
+                        <p class="paragrafo-projetos">Aplicação em Python e Flask para acompanhar produtos, clientes e pagamentos em um único fluxo.</p>
+                        <details class="projeto-sobre">
+                            <summary>Sobre o projeto</summary>
+                            <div class="projeto-sobre-conteudo">
+                                <p><strong>Problema:</strong> reduzir controles manuais e manter as movimentações de estoque ligadas às vendas.</p>
+                                <p><strong>Minha atuação:</strong> modelagem do fluxo, cadastro de registros, atualização de quantidades e organização das rotas.</p>
+                                <p><strong>Em aprofundamento:</strong> consistência de dados, validação de entradas e separação das responsabilidades no Flask.</p>
+                            </div>
+                        </details>
                         <div class="tags">
                             <span>Python</span>
                             <span>Flask</span>
@@ -132,112 +150,66 @@
             </div>
         </section>
 
-        <section id="evolucao" class="aprendizado">
-            <h2 class="titulo-secao">Em aprendizado</h2>
-            <p class="emdesenvolvimento-texto">Tecnologias e metodologias que seguem em evolucao continua no meu processo de aprendizado e pratica.</p>
-            <div class="lista-cards">
-                <div class="card-pequeno">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" alt="APIs" class="icone-card">
-                    <span>APIs REST</span>
-                </div>
-                <div class="card-pequeno">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" class="icone-card">
-                    <span>React</span>
-                </div>
-                <div class="card-pequeno">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring" class="icone-card">
-                    <span>Spring</span>
-                </div>
-                <div class="card-pequeno">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" alt="Flask" class="icone-card">
-                    <span>Flask</span>
-                </div>
-                <div class="card-pequeno">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-plain.svg" alt="Scrum" class="icone-card">
-                    <span>Scrum</span>
-                </div>
-                <div class="card-pequeno">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" class="icone-card">
-                    <span>Versionamento com Git</span>
-                </div>
-            </div>
-        </section>
-
         <section id="conhecimentos" class="conhecimentos">
-            <h2 class="titulo-secao">Conhecimentos</h2>
-            <div class="lista-cards">
-                <div class="card-pequeno">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" class="icone-card">
-                    <span>Java</span>
-                </div>
-                <div class="card-pequeno">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" class="icone-card">
-                    <span>Python</span>
-                </div>
-                <div class="card-pequeno">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="SQL" class="icone-card">
-                    <span>SQL</span>
-                </div>
-                <div class="card-pequeno">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" class="icone-card">
-                    <span>HTML5</span>
-                </div>
-                <div class="card-pequeno">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" class="icone-card">
-                    <span>CSS3</span>
-                </div>
-                <div class="card-pequeno">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" class="icone-card">
-                    <span>JavaScript</span>
-                </div>
-                <div class="card-pequeno">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" class="icone-card">
-                    <span>Git</span>
-                </div>
-                <div class="card-pequeno">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" class="icone-card">
-                    <span>GitHub</span>
-                </div>
-                <div class="card-pequeno">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/selenium/selenium-original.svg" alt="Automação de Testes QA" class="icone-card">
-                    <span>Automação de Testes (QA)</span>
-                </div>
-                <div class="card-pequeno">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" alt="Azure" class="icone-card">
-                    <span>Azure</span>
-                </div>
+            <h2 class="titulo-secao">Stack e foco técnico</h2>
+            <p class="emdesenvolvimento-texto">Uma especialidade principal, apoiada pelas ferramentas que uso para entregar e validar soluções completas.</p>
+            <div class="stack-grupos">
+                <article class="stack-grupo stack-principal">
+                    <span class="stack-rotulo">Foco principal</span>
+                    <h3>Backend com Java</h3>
+                    <p>Ecossistema em que concentro meus estudos e projetos mais recentes.</p>
+                    <div class="tags tags-stack">
+                        <span>Java</span><span>Spring</span><span>APIs REST</span><span>SQL</span>
+                    </div>
+                </article>
+                <article class="stack-grupo">
+                    <span class="stack-rotulo">Qualidade e entrega</span>
+                    <h3>Práticas que sustentam o código</h3>
+                    <p>Recursos usados para validar comportamentos e manter uma evolução organizada.</p>
+                    <div class="tags tags-stack">
+                        <span>Testes de software</span><span>QA</span><span>Git</span><span>GitHub</span>
+                    </div>
+                </article>
+                <article class="stack-grupo">
+                    <span class="stack-rotulo">Conhecimentos complementares</span>
+                    <h3>Visão de produto de ponta a ponta</h3>
+                    <p>Tecnologias que me ajudam a criar protótipos, interfaces e soluções em outros contextos.</p>
+                    <div class="tags tags-stack">
+                        <span>Python</span><span>Flask</span><span>HTML</span><span>CSS</span><span>JavaScript</span>
+                    </div>
+                </article>
             </div>
         </section>
 
         <section id="linha-do-tempo" class="linha-do-tempo">
-            <h2 class="titulo-secao">Linha do Tempo</h2>
+            <h2 class="titulo-secao">Como estou evoluindo</h2>
             <div class="timeline">
                 <div class="timeline-item">
-                    <span class="timeline-badge">Base</span>
-                    <h3>Fundamentos sólidos</h3>
-                    <p>Estruturação de lógica, boas práticas e domínio de tecnologias base.</p>
+                    <span class="timeline-badge">Fundamentos</span>
+                    <h3>Lógica e desenvolvimento web</h3>
+                    <p>Comecei construindo interfaces e aplicações para consolidar lógica, estrutura de código e experiência do usuário.</p>
                 </div>
                 <div class="timeline-item">
-                    <span class="timeline-badge">Web</span>
-                    <h3>Projetos web completos</h3>
-                    <p>Interfaces modernas e integrações com backends eficientes.</p>
+                    <span class="timeline-badge">Prática</span>
+                    <h3>Soluções de ponta a ponta</h3>
+                    <p>Projetos em Python, web e mobile ampliaram minha visão sobre dados, interface e necessidades do produto.</p>
                 </div>
                 <div class="timeline-item">
-                    <span class="timeline-badge">Backend + QA</span>
-                    <h3>Processos confiáveis</h3>
-                    <p>APIs com validações, testes e foco em consistência.</p>
+                    <span class="timeline-badge">Especialização</span>
+                    <h3>Backend com Java e Spring</h3>
+                    <p>Hoje concentro meus estudos em APIs, regras de negócio, SQL, arquitetura em camadas e testes.</p>
                 </div>
                 <div class="timeline-item">
-                    <span class="timeline-badge">Mobile</span>
-                    <h3>Apps com Expo</h3>
-                    <p>Experiências mobile rápidas e centradas no usuário.</p>
+                    <span class="timeline-badge">Próximo passo</span>
+                    <h3>Aprofundar qualidade e arquitetura</h3>
+                    <p>Meu objetivo é evoluir os projetos atuais com cobertura de testes, documentação e decisões técnicas mais maduras.</p>
                 </div>
             </div>
         </section>
 
         <section id="projetos" class="projetos">
-            <h2 class="titulo-secao">Meus Projetos</h2>
-            <p class="projetos-nota">Todos os projetos passam por testes de qualidade (QA) para garantir consistência e confiabilidade.</p>
+            <h2 class="titulo-secao">Projetos concluídos</h2>
+            <p class="projetos-nota">Abra “Sobre o projeto” para conhecer o problema, minha atuação e o principal aprendizado de cada entrega.</p>
             <div class="filtros">
                 <button class="filtro-btn is-active" type="button" data-filter="all" aria-pressed="true">Todos</button>
                 <button class="filtro-btn" type="button" data-filter="web" aria-pressed="false">Web</button>
@@ -250,6 +222,14 @@
                     <div class="caixa-textos-projetos">
                         <h3 class="info-projetos">Loja de bordados</h3>
                         <p class="paragrafo-projetos">Loja digital para divulgar bordados personalizados com foco em vitrine, detalhes do produto e contato rápido.</p>
+                        <details class="projeto-sobre">
+                            <summary>Sobre o projeto</summary>
+                            <div class="projeto-sobre-conteudo">
+                                <p><strong>Problema:</strong> apresentar peças artesanais de forma organizada e encurtar o caminho entre interesse e contato.</p>
+                                <p><strong>Minha atuação:</strong> estrutura da vitrine, hierarquia das informações e comportamento da interface.</p>
+                                <p><strong>Aprendizado:</strong> transformar um catálogo em uma navegação simples, responsiva e orientada ao produto.</p>
+                            </div>
+                        </details>
                         <div class="tags">
                             <span>HTML</span>
                             <span>CSS</span>
@@ -257,7 +237,7 @@
                             <span>UI</span>
                         </div>
                         <div class="projeto-acoes">
-                            <a href="https://ashleysouza.github.io/LojaBordado/" target="_blank" class="botao botao-primario" aria-label="Acessar demonstração online do projeto Loja de bordados">Demo Online</a>
+                            <a href="https://ashleysouza.github.io/LojaBordado/" target="_blank" rel="noopener noreferrer" class="botao botao-primario" aria-label="Acessar demonstração online do projeto Loja de bordados">Demo Online</a>
                         </div>
                     </div>
                 </article>
@@ -267,6 +247,14 @@
                     <div class="caixa-textos-projetos">
                         <h3 class="info-projetos">Loja de carros</h3>
                         <p class="paragrafo-projetos">Plataforma desenvolvida para simular uma concessionária digital, com foco em experiência do usuário e performance.</p>
+                        <details class="projeto-sobre">
+                            <summary>Sobre o projeto</summary>
+                            <div class="projeto-sobre-conteudo">
+                                <p><strong>Problema:</strong> tornar a consulta de veículos mais clara do que uma listagem extensa e sem prioridade visual.</p>
+                                <p><strong>Minha atuação:</strong> criação dos cards, organização dos dados dos veículos e interações da página.</p>
+                                <p><strong>Aprendizado:</strong> trabalhar consistência visual, responsividade e leitura rápida de informações comerciais.</p>
+                            </div>
+                        </details>
                         <div class="tags">
                             <span>HTML</span>
                             <span>CSS</span>
@@ -274,7 +262,7 @@
                             <span>UI</span>
                         </div>
                         <div class="projeto-acoes">
-                            <a href="https://ashleysouza.github.io/LOJA-CARROS/" target="_blank" class="botao botao-primario" aria-label="Acessar demonstração online do projeto Loja de carros">Demo Online</a>
+                            <a href="https://ashleysouza.github.io/LOJA-CARROS/" target="_blank" rel="noopener noreferrer" class="botao botao-primario" aria-label="Acessar demonstração online do projeto Loja de carros">Demo Online</a>
                         </div>
                     </div>
                 </article>
@@ -283,7 +271,15 @@
                     <img src="img/biblioteca-virtual.svg" alt="Biblioteca virtual" class="projetos-imagem" width="1200" height="800" loading="lazy" decoding="async">
                     <div class="caixa-textos-projetos">
                         <h3 class="info-projetos">Biblioteca virtual</h3>
-                        <p class="paragrafo-projetos">Aplicacao desenvolvida em Python para facilitar o acesso e o gerenciamento de livros digitais, simulando o funcionamento de uma biblioteca moderna.</p>
+                        <p class="paragrafo-projetos">Aplicação em Python para facilitar a consulta e o gerenciamento de livros digitais.</p>
+                        <details class="projeto-sobre">
+                            <summary>Sobre o projeto</summary>
+                            <div class="projeto-sobre-conteudo">
+                                <p><strong>Problema:</strong> reunir catálogo e operações de uma biblioteca em um fluxo digital fácil de consultar.</p>
+                                <p><strong>Minha atuação:</strong> organização das rotas, integração com os dados e construção da experiência de navegação.</p>
+                                <p><strong>Aprendizado:</strong> conectar interface, regras da aplicação e persistência sem perder clareza no código.</p>
+                            </div>
+                        </details>
                         <div class="tags">
                             <span>Python</span>
                             <span>SQL</span>
@@ -291,45 +287,7 @@
                             <span>Web</span>
                         </div>
                         <div class="projeto-acoes">
-                            <a href="https://biblioteca-virtual-43u5.onrender.com" target="_blank" class="botao botao-primario" aria-label="Acessar demonstração online do projeto Biblioteca virtual">Demo Online</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="projeto-card projeto-em-andamento" data-tags="backend api java">
-                    <div class="status-faixa">Em desenvolvimento</div>
-                    <img src="img/agenda-medica.svg" alt="Sistema de Agenda de Consultas Médicas" class="projetos-imagem" width="1200" height="800" loading="lazy" decoding="async">
-                    <div class="caixa-textos-projetos">
-                        <span class="badge-status">Projeto em andamento</span>
-                        <h3 class="info-projetos">Sistema de Agenda de Consultas Medicas</h3>
-                        <p class="paragrafo-projetos">Backend em Java com Spring para gerenciar agendamentos medicos, cadastro de pacientes, profissionais e validacao automatica de horarios.</p>
-                        <div class="tags">
-                            <span>Java</span>
-                            <span>Spring</span>
-                            <span>API</span>
-                            <span>Em andamento</span>
-                        </div>
-                        <div class="projeto-acoes">
-                            <a href="#emdesenvolvimento" class="botao botao-primario" aria-label="Ver o destaque do projeto Sistema de Agenda de Consultas Medicas">Ver destaque</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="projeto-card projeto-em-andamento" data-tags="backend api python sql">
-                    <div class="status-faixa">Em desenvolvimento</div>
-                    <img src="img/controle-estoque.svg" alt="Sistema de Controle de Estoque" class="projetos-imagem" width="1200" height="800" loading="lazy" decoding="async">
-                    <div class="caixa-textos-projetos">
-                        <span class="badge-status">Projeto em andamento</span>
-                        <h3 class="info-projetos">Sistema de Controle de Estoque</h3>
-                        <p class="paragrafo-projetos">Sistema em Python com Flask que abrange controle de estoque, fluxo de pagamento e gerenciamento de clientes.</p>
-                        <div class="tags">
-                            <span>Python</span>
-                            <span>Flask</span>
-                            <span>Estoque</span>
-                            <span>Pagamentos</span>
-                        </div>
-                        <div class="projeto-acoes">
-                            <a href="#emdesenvolvimento" class="botao botao-primario" aria-label="Ver o destaque do projeto Sistema de Controle de Estoque">Ver destaque</a>
+                            <a href="https://biblioteca-virtual-43u5.onrender.com" target="_blank" rel="noopener noreferrer" class="botao botao-primario" aria-label="Acessar demonstração online do projeto Biblioteca virtual">Demo Online</a>
                         </div>
                     </div>
                 </article>
@@ -339,6 +297,14 @@
                     <div class="caixa-textos-projetos">
                         <h3 class="info-projetos">Gerenciador de Tarefas (Expo)</h3>
                         <p class="paragrafo-projetos">Aplicativo para organizar tarefas diárias com criação, edição, exclusão e filtros por status, priorizando usabilidade e performance.</p>
+                        <details class="projeto-sobre">
+                            <summary>Sobre o projeto</summary>
+                            <div class="projeto-sobre-conteudo">
+                                <p><strong>Problema:</strong> organizar tarefas do dia a dia sem exigir muitos passos para registrar ou atualizar uma atividade.</p>
+                                <p><strong>Minha atuação:</strong> fluxo de criação e edição, filtros por status, testes no Android e disponibilização do APK.</p>
+                                <p><strong>Aprendizado:</strong> estados de interface, feedback das ações e validação em um dispositivo real.</p>
+                            </div>
+                        </details>
                         <div class="tags">
                             <span>Expo</span>
                             <span>React Native</span>
@@ -358,6 +324,14 @@
                     <div class="caixa-textos-projetos">
                         <h3 class="info-projetos">Barbearia Web</h3>
                         <p class="paragrafo-projetos">Site para barbearia com agendamento online, galeria de serviços e informações de contato, pensado para experiência clara e acessível.</p>
+                        <details class="projeto-sobre">
+                            <summary>Sobre o projeto</summary>
+                            <div class="projeto-sobre-conteudo">
+                                <p><strong>Problema:</strong> concentrar serviços, referências visuais e contato em uma presença digital direta.</p>
+                                <p><strong>Minha atuação:</strong> estrutura do site, apresentação dos serviços e fluxo de agendamento.</p>
+                                <p><strong>Aprendizado:</strong> organizar conteúdo local, chamadas para ação e navegação responsiva.</p>
+                            </div>
+                        </details>
                         <div class="tags">
                             <span>HTML</span>
                             <span>CSS</span>
@@ -365,7 +339,7 @@
                             <span>Web</span>
                         </div>
                         <div class="projeto-acoes">
-                            <a href="https://ashleysouza.github.io/barbearia/" class="botao botao-primario" aria-label="Acessar demonstração online do projeto Barbearia Web">Demo Online</a>
+                            <a href="https://ashleysouza.github.io/barbearia/" target="_blank" rel="noopener noreferrer" class="botao botao-primario" aria-label="Acessar demonstração online do projeto Barbearia Web">Demo Online</a>
                         </div>
                     </div>
                 </article>
