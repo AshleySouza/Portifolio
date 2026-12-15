@@ -1,6 +1,6 @@
 # Portfólio | Ashley Victória
 
-Site pessoal com meus projetos, stack e trajetória como desenvolvedora backend em formação, com foco em Java e Spring.
+Site pessoal com meus projetos, stack e trajetória como desenvolvedora full stack, com projetos em Java, Python, React e React Native.
 
 **Acesse:** https://ashleysouza.github.io/Portifolio/
 
