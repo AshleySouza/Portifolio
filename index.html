@@ -4,11 +4,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfólio | Ashley Vitória</title>
-    <meta name="description" content="Portfólio de Ashley Vitória, desenvolvedora backend com foco em Java, Spring, APIs REST, SQL e qualidade de software.">
-    <meta name="keywords" content="portfólio, desenvolvimento backend, Java, Spring, APIs REST, SQL, QA, Ashley Vitória">
-    <meta name="author" content="Ashley Vitória">
-    <link rel="preload" as="image" href="img/image.png">
+    <title>Portfólio | Ashley Victória</title>
+    <meta name="description" content="Portfólio de Ashley Victória, desenvolvedora backend com foco em Java, Spring, APIs REST, SQL e qualidade de software.">
+    <meta name="keywords" content="portfólio, desenvolvimento backend, Java, Spring, APIs REST, SQL, QA, Ashley Victória">
+    <meta name="author" content="Ashley Victória">
+    <meta name="theme-color" content="#0b1221">
+    <link rel="canonical" href="https://ashleysouza.github.io/Portifolio/">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:url" content="https://ashleysouza.github.io/Portifolio/">
+    <meta property="og:title" content="Ashley Victória | Desenvolvedora Backend">
+    <meta property="og:description" content="Portfólio com projetos em Java, Spring, Python, web e mobile.">
+    <meta property="og:image" content="https://ashleysouza.github.io/Portifolio/img/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+    <link rel="preload" as="image" href="img/perfil.webp">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -27,9 +39,9 @@
             <ul class="menu" id="menu-principal">
                 <li><a href="#inicio" class="menu-link">Início</a></li>
                 <li><a href="#sobre" class="menu-link">Sobre</a></li>
-                <li><a href="#emdesenvolvimento" class="menu-link">Projetos em Andamento</a></li>
+                <li><a href="#emdesenvolvimento" class="menu-link">Em andamento</a></li>
                 <li><a href="#conhecimentos" class="menu-link">Stack</a></li>
-                <li><a href="#linha-do-tempo" class="menu-link">Trajetória</a></li>
+                <li><a href="#experiencia" class="menu-link">Experiência</a></li>
                 <li><a href="#projetos" class="menu-link">Projetos</a></li>
                 <li><a href="#contato" class="menu-link">Contato</a></li>
             </ul>
@@ -41,13 +53,15 @@
         <section id="inicio" class="hero">
             <div class="hero-texto">
                 <span class="eyebrow">Olá, eu sou</span>
-                <h1>Ashley Vitória</h1>
+                <h1>Ashley Victória</h1>
                 <p class="hero-cargo">Desenvolvedora Backend • Java & Spring</p>
                 <p class="hero-sub">Construo APIs e sistemas com regras de negócio claras, dados bem estruturados e qualidade acompanhada por testes.</p>
                 <div class="hero-cta">
                     <a href="#projetos" class="botao botao-primario">Ver projetos</a>
                     <a href="#contato" class="botao botao-secundario">Falar comigo</a>
+                    <a href="docs/curriculo-ashley-victoria-desenvolvimento.pdf" target="_blank" rel="noopener noreferrer" class="botao botao-secundario">Currículo (PDF)</a>
                 </div>
+                <p class="hero-links"><a href="https://github.com/AshleySouza" target="_blank" rel="noopener noreferrer">GitHub</a> <a href="https://www.linkedin.com/in/ashley-souza-560181262/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
                 <div class="hero-meta">
                     <span>Java + Spring</span>
                     <span>APIs REST</span>
@@ -56,7 +70,7 @@
                 </div>
             </div>
             <div class="hero-media">
-                <img src="img/image.png" alt="Foto de perfil de Ashley Vitória" class="foto-perfil" width="240" height="240" decoding="async" fetchpriority="high">
+                <img src="img/perfil.webp" alt="Foto de perfil de Ashley Victória" class="foto-perfil" width="240" height="240" decoding="async" fetchpriority="high">
             </div>
         </section>
 
@@ -64,7 +78,7 @@
             <h2 class="titulo-secao">Sobre Mim</h2>
             <div class="sobre-caixa">
                 <p class="sobre-paragrafo">
-                    Sou desenvolvedora backend em formação, com foco no ecossistema Java e Spring. Gosto de transformar necessidades reais em regras de negócio, APIs e fluxos confiáveis. Nos meus projetos, pratico modelagem de dados, validações e testes para construir soluções que sejam fáceis de entender, manter e evoluir.
+                    Sou estagiária de TI na AR70, estudante de Análise e Desenvolvimento de Sistemas na UNIP e desenvolvedora backend em formação, com foco no ecossistema Java e Spring. Gosto de transformar necessidades reais em regras de negócio, APIs e fluxos confiáveis. Nos meus projetos, pratico modelagem de dados, validações e testes para construir soluções que sejam fáceis de entender, manter e evoluir.
                 </p>
                 <p class="sobre-paragrafo">
                     Minha experiência com Python, interfaces web e QA complementa esse foco: ela me ajuda a compreender o produto de ponta a ponta sem perder a profundidade que estou construindo em backend Java.
@@ -115,9 +129,6 @@
                             <span>API REST</span>
                             <span>SQL</span>
                         </div>
-                        <div class="projeto-acoes">
-                            <a href="#projetos" class="botao botao-primario">Ver destaque nos projetos</a>
-                        </div>
                     </div>
                 </article>
 
@@ -142,9 +153,6 @@
                             <span>Pagamentos</span>
                             <span>Clientes</span>
                         </div>
-                        <div class="projeto-acoes">
-                            <a href="#projetos" class="botao botao-primario">Ver destaque nos projetos</a>
-                        </div>
                     </div>
                 </article>
             </div>
@@ -159,7 +167,7 @@
                     <h3>Backend com Java</h3>
                     <p>Ecossistema em que concentro meus estudos e projetos mais recentes.</p>
                     <div class="tags tags-stack">
-                        <span>Java</span><span>Spring</span><span>APIs REST</span><span>SQL</span>
+                        <span>Java</span><span>Spring</span><span>APIs REST</span><span>SQL</span><span>MySQL</span>
                     </div>
                 </article>
                 <article class="stack-grupo">
@@ -175,8 +183,47 @@
                     <h3>Visão de produto de ponta a ponta</h3>
                     <p>Tecnologias que me ajudam a criar protótipos, interfaces e soluções em outros contextos.</p>
                     <div class="tags tags-stack">
-                        <span>Python</span><span>Flask</span><span>HTML</span><span>CSS</span><span>JavaScript</span>
+                        <span>Python</span><span>Flask</span><span>SQLite</span><span>JavaScript</span><span>React</span><span>React Native</span><span>Node.js</span><span>HTML</span><span>CSS</span><span>Figma</span>
                     </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="experiencia" class="linha-do-tempo">
+            <h2 class="titulo-secao">Experiência e formação</h2>
+            <div class="timeline">
+                <article class="timeline-item">
+                    <span class="timeline-badge">Atual</span>
+                    <h3>Estagiária de Tecnologia da Informação | AR70</h3>
+                    <ul class="timeline-lista">
+                        <li>Participo do desenvolvimento e da manutenção da intranet da empresa, em fase de homologação.</li>
+                        <li>Atendo chamados, resolvo problemas técnicos e oriento usuários sobre sistemas e ferramentas.</li>
+                        <li>Crio e organizo documentações e FAQs.</li>
+                    </ul>
+                </article>
+                <article class="timeline-item">
+                    <span class="timeline-badge">Experiência anterior</span>
+                    <h3>Assistente Administrativa | CL Uniformes e Bordados</h3>
+                    <p>Atendimento a clientes e colaboradores, organização de documentos e acompanhamento de demandas.</p>
+                </article>
+                <article class="timeline-item">
+                    <span class="timeline-badge">Experiência anterior</span>
+                    <h3>Jovem Aprendiz e Operadora de Caixa | GPA</h3>
+                    <p>Atendimento ao público, operação de sistemas de caixa e trabalho em equipe.</p>
+                </article>
+                <article class="timeline-item">
+                    <span class="timeline-badge">Formação</span>
+                    <h3>Análise e Desenvolvimento de Sistemas | UNIP</h3>
+                    <p>Curso superior de tecnologia em andamento, com conclusão prevista para 2028.</p>
+                </article>
+                <article class="timeline-item">
+                    <span class="timeline-badge">Cursos</span>
+                    <h3>Formação complementar</h3>
+                    <ul class="timeline-lista">
+                        <li>Nano Course Python, 80 horas | FIAP, 2026</li>
+                        <li>Desenvolvimento de Soluções de Inteligência Artificial na Nuvem | Senac</li>
+                        <li>QA Tester | Udemy</li>
+                    </ul>
                 </article>
             </div>
         </section>
@@ -218,7 +265,7 @@
             </div>
             <div class="projetos-caixa">
                 <article class="projeto-card" data-tags="web ui js">
-                    <img src="img/loja-bordados.svg" alt="Loja de bordados" class="projetos-imagem" width="1200" height="800" loading="lazy" decoding="async">
+                    <img src="img/loja-bordados.webp" alt="Página inicial da loja de bordados" class="projetos-imagem" width="1200" height="800" loading="lazy" decoding="async">
                     <div class="caixa-textos-projetos">
                         <h3 class="info-projetos">Loja de bordados</h3>
                         <p class="paragrafo-projetos">Loja digital para divulgar bordados personalizados com foco em vitrine, detalhes do produto e contato rápido.</p>
@@ -231,19 +278,20 @@
                             </div>
                         </details>
                         <div class="tags">
-                            <span>HTML</span>
-                            <span>CSS</span>
+                            <span>React</span>
+                            <span>Vite</span>
                             <span>JavaScript</span>
-                            <span>UI</span>
+                            <span>CSS</span>
                         </div>
                         <div class="projeto-acoes">
                             <a href="https://ashleysouza.github.io/LojaBordado/" target="_blank" rel="noopener noreferrer" class="botao botao-primario" aria-label="Acessar demonstração online do projeto Loja de bordados">Demo Online</a>
+                            <a href="https://github.com/AshleySouza/LojaBordado" target="_blank" rel="noopener noreferrer" class="botao botao-secundario" aria-label="Ver código do projeto Loja de bordados no GitHub">Ver código</a>
                         </div>
                     </div>
                 </article>
 
                 <article class="projeto-card" data-tags="web ui js">
-                    <img src="img/loja-carros.svg" alt="Loja de carros" class="projetos-imagem" width="1200" height="800" loading="lazy" decoding="async">
+                    <img src="img/loja-carros.webp" alt="Página inicial da loja de carros AutoMax" class="projetos-imagem" width="1200" height="800" loading="lazy" decoding="async">
                     <div class="caixa-textos-projetos">
                         <h3 class="info-projetos">Loja de carros</h3>
                         <p class="paragrafo-projetos">Plataforma desenvolvida para simular uma concessionária digital, com foco em experiência do usuário e performance.</p>
@@ -263,37 +311,40 @@
                         </div>
                         <div class="projeto-acoes">
                             <a href="https://ashleysouza.github.io/LOJA-CARROS/" target="_blank" rel="noopener noreferrer" class="botao botao-primario" aria-label="Acessar demonstração online do projeto Loja de carros">Demo Online</a>
+                            <a href="https://github.com/AshleySouza/LOJA-CARROS" target="_blank" rel="noopener noreferrer" class="botao botao-secundario" aria-label="Ver código do projeto Loja de carros no GitHub">Ver código</a>
                         </div>
                     </div>
                 </article>
 
                 <article class="projeto-card" data-tags="web backend sql">
-                    <img src="img/biblioteca-virtual.svg" alt="Biblioteca virtual" class="projetos-imagem" width="1200" height="800" loading="lazy" decoding="async">
+                    <img src="img/biblioteca-virtual.webp" alt="Tela de acervo da Biblioteca virtual, com busca e ações de empréstimo" class="projetos-imagem" width="1200" height="800" loading="lazy" decoding="async">
                     <div class="caixa-textos-projetos">
                         <h3 class="info-projetos">Biblioteca virtual</h3>
-                        <p class="paragrafo-projetos">Aplicação em Python para facilitar a consulta e o gerenciamento de livros digitais.</p>
+                        <p class="paragrafo-projetos">Sistema em Python e Flask para gerenciar acervo, usuários e empréstimos, com perfis de acesso para administração e leitura.</p>
                         <details class="projeto-sobre">
                             <summary>Sobre o projeto</summary>
                             <div class="projeto-sobre-conteudo">
                                 <p><strong>Problema:</strong> reunir catálogo e operações de uma biblioteca em um fluxo digital fácil de consultar.</p>
-                                <p><strong>Minha atuação:</strong> organização das rotas, integração com os dados e construção da experiência de navegação.</p>
+                                <p><strong>Minha atuação:</strong> rotas em Flask, persistência em SQLite, senhas com hash, proteção CSRF, controle de acesso por perfil e testes automatizados.</p>
                                 <p><strong>Aprendizado:</strong> conectar interface, regras da aplicação e persistência sem perder clareza no código.</p>
                             </div>
                         </details>
                         <div class="tags">
                             <span>Python</span>
-                            <span>SQL</span>
-                            <span>UX</span>
-                            <span>Web</span>
+                            <span>Flask</span>
+                            <span>SQLite</span>
+                            <span>Testes</span>
                         </div>
                         <div class="projeto-acoes">
                             <a href="https://biblioteca-virtual-43u5.onrender.com" target="_blank" rel="noopener noreferrer" class="botao botao-primario" aria-label="Acessar demonstração online do projeto Biblioteca virtual">Demo Online</a>
+                            <a href="https://github.com/AshleySouza/biblioteca_virtual" target="_blank" rel="noopener noreferrer" class="botao botao-secundario" aria-label="Ver código do projeto Biblioteca virtual no GitHub">Ver código</a>
                         </div>
+                        <p class="nota-apk">A demo usa hospedagem gratuita e pode levar cerca de 1 minuto para abrir.</p>
                     </div>
                 </article>
 
                 <article class="projeto-card destaque-apk" data-tags="mobile qa">
-                    <img src="img/gerenciador-de-tarefas.svg" alt="Gerenciador de Tarefas" class="projetos-imagem" width="1200" height="800" loading="lazy" decoding="async">
+                    <img src="img/gerenciador-de-tarefas.webp" alt="Três telas do aplicativo com tarefas, status e progresso" class="projetos-imagem" width="1200" height="800" loading="lazy" decoding="async">
                     <div class="caixa-textos-projetos">
                         <h3 class="info-projetos">Gerenciador de Tarefas (Expo)</h3>
                         <p class="paragrafo-projetos">Aplicativo para organizar tarefas diárias com criação, edição, exclusão e filtros por status, priorizando usabilidade e performance.</p>
@@ -312,23 +363,23 @@
                             <span>QA</span>
                         </div>
                         <div class="projeto-acoes">
-                            <a href="img/Screen_Recording_20260214_004413_Expo%20Go.mp4" class="botao botao-primario" data-video="img/Screen_Recording_20260214_004413_Expo%20Go.mp4" aria-label="Ver demonstração em vídeo do projeto Gerenciador de Tarefas">Demo Online</a>
+                            <a href="img/Screen_Recording_20260214_004413_Expo%20Go.mp4" class="botao botao-primario" data-video="img/Screen_Recording_20260214_004413_Expo%20Go.mp4" aria-label="Ver demonstração em vídeo do projeto Gerenciador de Tarefas">Ver vídeo</a>
                             <a href="img/application-e1b6ca30-9067-44d8-aec1-9603dc762c66.apk" class="botao botao-secundario" download="gerenciador-de-tarefas.apk" aria-label="Baixar APK do projeto Gerenciador de Tarefas">Download APK</a>
                         </div>
-                        <p class="nota-apk">O APK está pronto para download e teste no Android.</p>
+                        <p class="nota-apk">APK para Android, com cerca de 85 MB.</p>
                     </div>
                 </article>
 
                 <article class="projeto-card" data-tags="web ui js">
-                    <img src="img/barbearia.svg" alt="Projeto de barbearia web" class="projetos-imagem" width="1200" height="800" loading="lazy" decoding="async">
+                    <img src="img/barbearia.webp" alt="Página inicial da barbearia Blacktrim" class="projetos-imagem" width="1200" height="800" loading="lazy" decoding="async">
                     <div class="caixa-textos-projetos">
                         <h3 class="info-projetos">Barbearia Web</h3>
-                        <p class="paragrafo-projetos">Site para barbearia com agendamento online, galeria de serviços e informações de contato, pensado para experiência clara e acessível.</p>
+                        <p class="paragrafo-projetos">Site para barbearia com serviços, equipe, tema claro e escuro e um simulador de agendamento que bloqueia horários já reservados.</p>
                         <details class="projeto-sobre">
                             <summary>Sobre o projeto</summary>
                             <div class="projeto-sobre-conteudo">
                                 <p><strong>Problema:</strong> concentrar serviços, referências visuais e contato em uma presença digital direta.</p>
-                                <p><strong>Minha atuação:</strong> estrutura do site, apresentação dos serviços e fluxo de agendamento.</p>
+                                <p><strong>Minha atuação:</strong> estrutura do site, apresentação dos serviços e simulação do agendamento, com os dados salvos no próprio navegador.</p>
                                 <p><strong>Aprendizado:</strong> organizar conteúdo local, chamadas para ação e navegação responsiva.</p>
                             </div>
                         </details>
@@ -336,10 +387,11 @@
                             <span>HTML</span>
                             <span>CSS</span>
                             <span>JavaScript</span>
-                            <span>Web</span>
+                            <span>localStorage</span>
                         </div>
                         <div class="projeto-acoes">
                             <a href="https://ashleysouza.github.io/barbearia/" target="_blank" rel="noopener noreferrer" class="botao botao-primario" aria-label="Acessar demonstração online do projeto Barbearia Web">Demo Online</a>
+                            <a href="https://github.com/AshleySouza/barbearia" target="_blank" rel="noopener noreferrer" class="botao botao-secundario" aria-label="Ver código do projeto Barbearia Web no GitHub">Ver código</a>
                         </div>
                     </div>
                 </article>
@@ -350,15 +402,18 @@
             <h2 class="titulo-secao">Contato</h2>
             <p class="contato-sub">Quer conversar sobre um projeto ou oportunidade? Me envie uma mensagem.</p>
             <form id="contact-form">
-                <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
-                <input type="email" id="email" name="email" placeholder="Seu e-mail" required>
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome" autocomplete="name" required>
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="Seu e-mail" autocomplete="email" required>
+                <label for="mensagem">Mensagem</label>
                 <textarea id="mensagem" name="mensagem" placeholder="Sua mensagem" required></textarea>
-                <button type="submit" id="enviar-whatsapp" class="botao botao-primario">Enviar WhatsApp</button>
+                <button type="submit" id="enviar-whatsapp" class="botao botao-primario">Enviar pelo WhatsApp</button>
             </form>
         </section>
     </main>
 
-    <div class="modal" id="video-modal" aria-hidden="true" role="dialog" aria-label="Demonstração em vídeo">
+    <div class="modal" id="video-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Demonstração em vídeo">
         <div class="modal-overlay" data-close="true"></div>
         <div class="modal-content" role="document">
             <button class="modal-close" type="button" aria-label="Fechar vídeo" data-close="true">Fechar</button>
@@ -369,7 +424,8 @@
     </div>
 
     <footer class="rodape">
-        <p>© 2026 Ashley Vitória. Todos os direitos reservados.</p>
+        <p class="rodape-links"><a href="https://github.com/AshleySouza" target="_blank" rel="noopener noreferrer">GitHub</a> <a href="https://www.linkedin.com/in/ashley-souza-560181262/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+        <p>© 2026 Ashley Victória. Todos os direitos reservados.</p>
     </footer>
 
     <script src="js/script.js"></script>

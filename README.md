@@ -1,15 +1,31 @@
-# Projeto HTML Básico
+# Portfólio | Ashley Victória
 
-Este projeto contém uma estrutura inicial para desenvolvimento web com HTML, CSS e JavaScript.
+Site pessoal com meus projetos, stack e trajetória como desenvolvedora backend em formação, com foco em Java e Spring.
+
+**Acesse:** https://ashleysouza.github.io/Portifolio/
+
+## Projetos apresentados
+
+| Projeto | Tecnologias | Código |
+|---|---|---|
+| Biblioteca virtual | Python, Flask, SQLite | [biblioteca_virtual](https://github.com/AshleySouza/biblioteca_virtual) |
+| Loja de bordados | React, Vite | [LojaBordado](https://github.com/AshleySouza/LojaBordado) |
+| Loja de carros | HTML, CSS, JavaScript | [LOJA-CARROS](https://github.com/AshleySouza/LOJA-CARROS) |
+| Barbearia Web | HTML, CSS, JavaScript | [barbearia](https://github.com/AshleySouza/barbearia) |
+| Gerenciador de Tarefas | React Native, Expo | Vídeo e APK no site |
+
+## Tecnologias do site
+
+HTML, CSS e JavaScript, sem frameworks nem etapa de build.
+
+## Como executar
+
+Abra o arquivo `index.html` no navegador.
 
 ## Estrutura
-- `index.html`: Página principal
-- `css/style.css`: Estilos da página
-- `js/script.js`: Scripts JavaScript
 
-## Como usar
-Abra o arquivo `index.html` em seu navegador para visualizar o projeto.
-
----
-
-Este README pode ser expandido conforme o projeto evolui.
+- `index.html`: conteúdo da página
+- `css/style.css`: estilos e responsividade
+- `js/script.js`: menu, filtros, vídeo e formulário de contato
+- `img/`: imagens, vídeo e APK
+- `docs/`: currículo em PDF
