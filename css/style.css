@@ -451,6 +451,7 @@ h3 {
 
 .projetos-andamento-caixa {
     margin-top: 2.5rem;
+    max-width: 540px;
 }
 
 .projeto-card {

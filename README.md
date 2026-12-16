@@ -8,6 +8,7 @@ Site pessoal com meus projetos, stack e trajetória como desenvolvedora full sta
 
 | Projeto | Tecnologias | Código |
 |---|---|---|
+| Agenda Médica | Java, Spring Boot, PostgreSQL, React, TypeScript | [Agenda-M-dica](https://github.com/AshleySouza/Agenda-M-dica) |
 | Biblioteca virtual | Python, Flask, SQLite | [biblioteca_virtual](https://github.com/AshleySouza/biblioteca_virtual) |
 | Loja de bordados | React, Vite | [LojaBordado](https://github.com/AshleySouza/LojaBordado) |
 | Loja de carros | HTML, CSS, JavaScript | [LOJA-CARROS](https://github.com/AshleySouza/LOJA-CARROS) |
